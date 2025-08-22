@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ex Minister Semmalai | ADMK Welfare & Schemes</title>
+  <style>
+    /* --------------------
+       GLOBAL STYLES
+    -------------------- */
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #fdfdfd;
+      color: #222;
+      line-height: 1.6;
+    }
+    header {
+      background: #007a33; /* ADMK Green */
+      color: #fff;
+      padding: 1rem 2rem;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.5rem;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .lang-toggle {
+      background: #fff;
+      color: #007a33;
+      padding: 6px 12px;
+      border-radius: 20px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      font-weight: bold;
+      border: none;
+    }
+    section {
+      padding: 3rem 2rem;
+      max-width: 1200px;
+      margin: auto;
+    }
+    h2 {
+      color: #007a33;
+      border-left: 6px solid gold;
+      padding-left: 10px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px;
+      margin: 15px 0;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    footer {
+      background: #222;
+      color: #fff;
+      padding: 2rem;
+      text-align: center;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+    /* Animation */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeIn 1s forwards;
+    }
+    @keyframes fadeIn {
+      to {opacity: 1; transform: translateY(0);}
+    }
+    /* Contact form */
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+    form input, form textarea {
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+    }
+    form button {
+      background: #007a33;
+      color: #fff;
+      border: none;
+      padding: 12px;
+      font-size: 1rem;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    form button:hover {
+      background: #005a26;
+    }
+    /* Responsive */
+    @media(max-width:768px) {
+      header {flex-direction: column;}
+      nav {margin-top: 10px;}
+    }
+  </style>
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <h1 id="site-title">Ex Minister Semmalai</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#amma">Amma Schemes</a>
+      <a href="#eps">EPS Schemes</a>
+      <a href="#welfare">Our Welfare</a>
+      <a href="#dmk">DMK Failures</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="lang-toggle" onclick="toggleLanguage()">தமிழ்</button>
+  </header>
+
+  <!-- HERO -->
+  <section style="text-align:center; background:#f0f8f5; padding:4rem 2rem;">
+    <h1 id="hero-title">Leader from Mettur, Salem District</h1>
+    <p id="hero-subtitle">Serving the people with dedication and continuing the legacy of Puratchi Thalaivi Amma and EPS.</p>
+  </section>
+
+  <!-- ABOUT SEMMALAI -->
+  <section id="about">
+    <h2 id="about-title">About Ex-Minister Semmalai</h2>
+    <div class="card fade-in">
+      <p id="about-desc">
+        Semmalai, senior leader from Mettur in Salem District, has served the people with honesty and dedication as an ADMK minister. 
+        He has worked towards the welfare of farmers, women, youth and the poor. His political journey is deeply connected with the 
+        ideals of Puratchi Thalaivi Amma (Jayalalithaa) and Puratchi Thalaivar MGR.
+      </p>
+    </div>
+  </section>
+
+  <!-- AMMA SCHEMES -->
+  <section id="amma">
+    <h2 id="amma-title">Puratchi Thalaivi Amma's Successful Schemes</h2>
+    <div class="grid">
+      <div class="card fade-in">
+        <h3>Amma Unavagam</h3>
+        <p id="amma1">
+          Low-cost healthy food canteens serving the poor, students, workers, and travelers across Tamil Nadu. 
+          It became a model for social justice and welfare globally.
+        </p>
+      </div>
+      <div class="card fade-in">
+        <h3>Free Laptops for Students</h3>
+        <p id="amma2">
+          To empower youth with digital education, Amma introduced free laptops for school and college students, 
+          making Tamil Nadu a leader in IT literacy.
+        </p>
+      </div>
+      <div class="card fade-in">
+        <h3>Cradle Baby Scheme</h3>
+        <p id="amma3">
+          A life-saving scheme for female infants, encouraging parents to give children a future instead of abandoning them. 
+          This reduced female infanticide drastically.
+        </p>
+      </div>
+      <div class="card fade-in">
+        <h3>Amma Salt, Cement & Water</h3>
+        <p id="amma4">
+          Amma introduced low-cost essential commodities like salt, cement and drinking water, making daily life easier for the poor and middle class.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- EPS SCHEMES -->
+  <section id="eps">
+    <h2 id="eps-title">Edappadi Palanisamy's Successful Schemes</h2>
+    <div class="grid">
+      <div class="card fade-in">
+        <h3>Kudimaramathu Scheme</h3>
+        <p id="eps1">
+          A people-participation water management project to revive lakes and ponds, ensuring irrigation support for farmers.
+        </p>
+      </div>
+      <div class="card fade-in">
+        <h3>Infrastructure Development</h3>
+        <p id="eps2">
+          Major focus on road connectivity, flyovers, and bridges across Tamil Nadu to boost trade and travel.
+        </p>
+      </div>
+      <div class="card fade-in">
+        <h3>Agriculture Subsidies</h3>
+        <p id="eps3">
+          EPS introduced schemes for free electricity to farmers, seed subsidies, and crop insurance support.
+        </p>
+      </div>
+      <div class="card fade-in">
+        <h3>Health & Rural Welfare</h3>
+        <p id="eps4">
+          Rural medical camps, new primary health centres, and maternity benefits were expanded under his leadership.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- OUR WELFARE ACTIVITIES -->
+  <section id="welfare">
+    <h2 id="welfare-title">Our Welfare Activities in Mettur</h2>
+    <div class="card fade-in">
+      <ul id="welfare-list">
+        <li>Free medical camps for villagers.</li>
+        <li>Educational sponsorships for poor students.</li>
+        <li>Disaster relief for flood and drought victims.</li>
+        <li>Youth skill development and job guidance programs.</li>
+        <li>Support for women self-help groups.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- DMK FAILURES -->
+  <section id="dmk">
+    <h2 id="dmk-title">DMK Failures & Public Grievances</h2>
+    <div class="grid">
+      <div class="card fade-in">
+        <h3>Electricity & Power</h3>
+        <p id="dmk1">Frequent power cuts and tariff hikes burdened people and industries.</p>
+      </div>
+      <div class="card fade-in">
+        <h3>Price Hike</h3>
+        <p id="dmk2">Fuel, cooking gas, and essential commodities saw steep rise, affecting middle and poor class families.</p>
+      </div>
+      <div class="card fade-in">
+        <h3>Law & Order</h3>
+        <p id="dmk3">Incidents of rowdyism, corruption, and lawlessness increased, creating insecurity among people.</p>
+      </div>
+      <div class="card fade-in">
+        <h3>Unfulfilled Promises</h3>
+        <p id="dmk4">Many election promises were not kept, disappointing the public, especially farmers and women.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials">
+    <h2 id="testimonials-title">Public Voices</h2>
+    <div class="grid">
+      <div class="card fade-in">
+        <p>"Amma’s schemes helped me educate my children. We still benefit from Amma Unavagam daily." – Rani, Salem</p>
+      </div>
+      <div class="card fade-in">
+        <p>"EPS water management scheme saved our fields. We are grateful for ADMK leadership." – Farmer from Mettur</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <h2 id="faq-title">FAQ</h2>
+    <div class="card fade-in">
+      <p><b>Q:</b> What was Amma’s most impactful welfare scheme? <br>
+      <b>A:</b> Amma Unavagam and Cradle Baby Scheme saved lives and fed millions.</p>
+    </div>
+    <div class="card fade-in">
+      <p><b>Q:</b> What is EPS known for? <br>
+      <b>A:</b> Water management, infrastructure, and farmer support programs.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2 id="contact-title">Contact Us</h2>
+    <div class="card fade-in">
+      <form>
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea rows="5" placeholder="Your Message"></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p id="footer-text">Ex-Minister Semmalai | Mettur, Salem District | ADMK</p>
+    <p>Contact: 9884010907 | Email: info@admkwelfare.org</p>
+  </footer>
+
+  <!-- JS FOR LANGUAGE TOGGLE -->
+  <script>
+    let isTamil = false;
+    function toggleLanguage(){
+      isTamil = !isTamil;
+      document.querySelector('.lang-toggle').innerText = isTamil ? "English" : "தமிழ்";
+
+      document.getElementById('site-title').innerText = isTamil ? "முன்னாள் அமைச்சர் செம்மலை" : "Ex Minister Semmalai";
+      document.getElementById('hero-title').innerText = isTamil ? "மேட்டூர், சேலம் மாவட்டத்தின் தலைவர்" : "Leader from Mettur, Salem District";
+      document.getElementById('hero-subtitle').innerText = isTamil ? 
+        "மக்கள் சேவைக்கு அர்ப்பணிப்பு, புரட்சித் தலைவர் எம்ஜிஆர் மற்றும் புரட்சித் தலைவி அம்மாவின் அடிச்சுவட்டில்." :
+        "Serving the people with dedication and continuing the legacy of Puratchi Thalaivi Amma and EPS.";
+
+      document.getElementById('about-title').innerText = isTamil ? "முன்னாள் அமைச்சர் செம்மலை பற்றி" : "About Ex-Minister Semmalai";
+      document.getElementById('about-desc').innerText = isTamil ? 
+        "மேட்டூர் சேலம் மாவட்டத்தை சேர்ந்த மூத்த தலைவர் செம்மலை அவர்கள், நேர்மை மற்றும் அர்ப்பணிப்புடன் மக்கள் சேவையில் ஈடுபட்டு வந்தவர். புரட்சித் தலைவி ஜெயலலிதா மற்றும் புரட்சித் தலைவர் எம்ஜிஆர் அவர்களின் கொள்கைகளுடன் அவர் அரசியல் பயணம் ஆழமாக இணைந்துள்ளது." :
+        "Semmalai, senior leader from Mettur in Salem District, has served the people with honesty and dedication as an ADMK minister. He has worked towards the welfare of farmers, women, youth and the poor. His political journey is deeply connected with the ideals of Puratchi Thalaivi Amma (Jayalalithaa) and Puratchi Thalaivar MGR.";
+
+      document.getElementById('amma-title').innerText = isTamil ? "புரட்சித் தலைவி அம்மாவின் வெற்றிகரமான திட்டங்கள்" : "Puratchi Thalaivi Amma's Successful Schemes";
+      document.getElementById('amma1').innerText = isTamil ? "அம்மா உணவகம் ஏழைகள், மாணவர்கள், தொழிலாளர்கள் ஆகியோருக்கு குறைந்த விலையில் சத்தான உணவு வழங்கியது." : "Low-cost healthy food canteens serving the poor, students, workers, and travelers across Tamil Nadu.";
+      document.getElementById('amma2').innerText = isTamil ? "மாணவர்களுக்கு இலவசமாக லேப்டாப் வழங்கி, டிஜிட்டல் கல்வியில் தமிழ்நாட்டை முன்னோடியாக மாற்றினார்." : "To empower youth with digital education, Amma introduced free laptops for school and college students.";
+      document.getElementById('amma3').innerText = isTamil ? "பெண் குழந்தைகள் காப்பாற்றப்பட்ட பாசக்குழந்தை திட்டம், பெண் குழந்தை கொலை குறைய உதவியது." : "A life-saving scheme for female infants, encouraging parents to give children a future.";
+      document.getElementById('amma4').innerText = isTamil ? "அம்மா உப்பு, சிமெண்டு, குடிநீர் போன்ற அத்தியாவசிய பொருட்களை குறைந்த விலையில் வழங்கினார்." : "Amma introduced low-cost salt, cement and drinking water for the people.";
+
+      document.getElementById('eps-title').innerText = isTamil ? "எடப்பாடி பழனிசாமியின் வெற்றிகரமான திட்டங்கள்" : "Edappadi Palanisamy's Successful Schemes";
+      document.getElementById('eps1').innerText = isTamil ? "குடிமராமத்து திட்டம் மூலம் ஏரிகள், குளங்கள் சீரமைக்கப்பட்டு விவசாயத்திற்கு நீர் ஆதாரம் உறுதி செய்யப்பட்டது." : "A people-participation water management project to revive lakes and ponds.";
+      document.getElementById('eps2').innerText = isTamil ? "சாலைகள், மேம்பாலங்கள், பாலங்கள் கட்டப்பட்டு வர்த்தகமும் பயணமும் மேம்படுத்தப்பட்டது." : "Major focus on road connectivity, flyovers, and bridges.";
+      document.getElementById('eps3').innerText = isTamil ? "விவசாயிகளுக்கு இலவச மின்சாரம், விதை உதவித்தொகை, பயிர் காப்பீடு வழங்கப்பட்டது." : "EPS introduced free electricity, subsidies, and crop insurance.";
+      document.getElementById('eps4').innerText = isTamil ? "மருத்துவ முகாம்கள், புதிய சுகாதார மையங்கள், தாய்மை நல திட்டங்கள் விரிவாக்கப்பட்டன." : "Rural medical camps and maternity benefits were expanded.";
+
+      document.getElementById('welfare-title').innerText = isTamil ? "மேட்டூரில் எங்கள் நலத் திட்டங்கள்" : "Our Welfare Activities in Mettur";
+      document.getElementById('welfare-list').innerHTML = isTamil ? 
+        "<li>கிராமங்களுக்கு இலவச மருத்துவ முகாம்கள்.</li><li>பாதிக்கப்பட்ட மாணவர்களுக்கு கல்வி உதவி.</li><li>வெள்ளம் மற்றும் வறட்சியில் மீட்பு உதவி.</li><li>இளைஞர்களுக்கான திறன் பயிற்சி.</li><li>பெண்கள் சுய உதவி குழுக்களுக்கு ஆதரவு.</li>" :
+        "<li>Free medical camps for villagers.</li><li>Educational sponsorships for poor students.</li><li>Disaster relief for flood and drought victims.</li><li>Youth skill development and job guidance programs.</li><li>Support for women self-help groups.</li>";
+
+      document.getElementById('dmk-title').innerText = isTamil ? "திமுக தோல்விகள் மற்றும் மக்கள் குறைகள்" : "DMK Failures & Public Grievances";
+      document.getElementById('dmk1').innerText = isTamil ? "அடிக்கடி மின்வெட்டு மற்றும் கட்டண உயர்வு மக்களுக்கும் தொழில்களுக்கும் சுமையாக இருந்தது." : "Frequent power cuts burdened people and industries.";
+      document.getElementById('dmk2').innerText = isTamil ? "எரிபொருள், எரிவாயு மற்றும் அத்தியாவசிய பொருட்கள் விலை உயர்ந்தது." : "Fuel, cooking gas, and commodities rose steeply.";
+          <!-- Amma's Welfare Schemes Section -->
+    <section id="amma-schemes" class="section">
+        <div class="container">
+            <h2 class="section-title">Puratchi Thalaivi Amma's Successful Welfare Schemes</h2>
+            <div class="card">
+                <h3>Amma Unavagam (Amma Canteens)</h3>
+                <p><b>English:</b> Amma introduced the revolutionary low-cost canteens where food is served at highly affordable rates. 
+                This initiative ensured that no poor person in Tamil Nadu goes hungry.</p>
+                <p><b>தமிழ்:</b> பசித்தோரை பசியாறச் செய்வதற்காக அம்மா தொடங்கிய அம்மா உணவகங்களில், மிகக் குறைந்த விலைக்கு சத்தான 
+                உணவுகள் வழங்கப்பட்டன. இதனால் ஏழைகள் பசியால் தவிக்க வேண்டியதில்லை.</p>
+            </div>
+            <div class="card">
+                <h3>Free Laptop Scheme</h3>
+                <p><b>English:</b> To empower students with technology, Amma’s government distributed free laptops to lakhs of students across Tamil Nadu.</p>
+                <p><b>தமிழ்:</b> மாணவர்களைத் தொழில்நுட்பத்தில் முன்னேற்றச் செய்வதற்காக இலவசமாக மடிக்கணினிகள் வழங்கப்பட்டன.</p>
+            </div>
+            <div class="card">
+                <h3>Amma Salt, Amma Cement, Amma Water</h3>
+                <p><b>English:</b> Amma ensured daily essential commodities were made available at affordable prices to the poor through Amma-branded products.</p>
+                <p><b>தமிழ்:</b> ஏழை மக்கள் பயன்பெற தினசரி தேவையான பொருட்கள் குறைந்த விலையில் “அம்மா உப்பு”, “அம்மா சிமெண்டு”, 
+                “அம்மா தண்ணீர்” என வழங்கப்பட்டன.</p>
+            </div>
+            <div class="card">
+                <h3>Cradle Baby Scheme</h3>
+                <p><b>English:</b> A landmark welfare measure to save female infants from being abandoned, Amma established baby cradle centers.</p>
+                <p><b>தமிழ்:</b> பெண் குழந்தைகளைக் காப்பாற்றுவதற்காக குழந்தைத் தாலாட்டுத் திட்டம் அறிமுகப்படுத்தப்பட்டது.</p>
+            </div>
+            <div class="card">
+                <h3>Amma Health Schemes</h3>
+                <p><b>English:</b> Amma introduced several health insurance and public welfare medical camps benefiting lakhs of families.</p>
+                <p><b>தமிழ்:</b> இலட்சக்கணக்கான குடும்பங்களுக்கு நலத்திட்ட மருத்துவ காப்பீடு மற்றும் இலவச மருத்துவ முகாம்கள் நடத்தப்பட்டன.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- EPS's Welfare Schemes Section -->
+    <section id="eps-schemes" class="section">
+        <div class="container">
+            <h2 class="section-title">Edappadi K. Palaniswami's Welfare Schemes</h2>
+            <div class="card">
+                <h3>Kudimaramathu Scheme</h3>
+                <p><b>English:</b> EPS revived thousands of water bodies through the Kudimaramathu scheme, ensuring water security for farmers.</p>
+                <p><b>தமிழ்:</b> விவசாயிகளுக்கான நீர்பாசன பாதுகாப்பை உறுதிசெய்ய, குடிமராமத்து திட்டத்தின் மூலம் ஆயிரக்கணக்கான 
+                ஏரிகள் புதுப்பிக்கப்பட்டன.</p>
+            </div>
+            <div class="card">
+                <h3>Agriculture Support Schemes</h3>
+                <p><b>English:</b> Special subsidies, free equipment distribution, and farmer loan waivers were introduced.</p>
+                <p><b>தமிழ்:</b> விவசாயிகளுக்கான மானியம், இலவச உபகரணங்கள், கடன் தள்ளுபடி உள்ளிட்ட திட்டங்கள் அறிமுகப்படுத்தப்பட்டன.</p>
+            </div>
+            <div class="card">
+                <h3>Infrastructure Development</h3>
+                <p><b>English:</b> EPS focused on building highways, bridges, and improving rural connectivity.</p>
+                <p><b>தமிழ்:</b> சாலை, பாலம், கிராமப்புற இணைப்பு ஆகியவற்றை மேம்படுத்த அடிக்கடி பணிகள் மேற்கொள்ளப்பட்டன.</p>
+            </div>
+            <div class="card">
+                <h3>Rural Sanitation & Toilets</h3>
+                <p><b>English:</b> Special focus on Swachh Bharat mission in Tamil Nadu with thousands of rural toilets built.</p>
+                <p><b>தமிழ்:</b> சுவச்ச் பாரத் இயக்கத்தில், EPS அரசு ஆயிரக்கணக்கான கிராமப்புறக் கழிப்பறைகளை அமைத்தது.</p>
+            </div>
+            <div class="card">
+                <h3>Health & Emergency Services</h3>
+                <p><b>English:</b> EPS strengthened emergency ambulance services and health camps in rural areas.</p>
+                <p><b>தமிழ்:</b> EPS அரசு அவசர ஆம்புலன்ஸ் சேவைகள் மற்றும் கிராமப்புறங்களில் இலவச சுகாதார முகாம்களை வலுப்படுத்தியது.</p>
+            </div>
+        </div>
+    </section>
+
